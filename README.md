@@ -35,5 +35,5 @@ Beyond the starter language, this Animator adds new shapes, math builtins, and c
 ### Example
 
 ```
-Path(Function(fn(x) { 100.0 * sin(x / 50) }), 0, 30, 2)
+Path(Function(fn(x) { 100.0 * sin(div(x, 50)) }), 0, 30, 2)
 ```
